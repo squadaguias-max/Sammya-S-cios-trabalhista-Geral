@@ -1,0 +1,8 @@
+import { Instagram, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import logo from "../../assets/logo 1.png";
+import { templateConfig as site, whatsappUrl } from "../../config/template.config";
+
+export function Footer() {
+  const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.office.mapsQuery)}`;
+  return <footer><div className="container footer-grid"><div className="footer-brand"><img src={logo} alt="Nogueira de Sá Advogados" /><p>Orientação jurídica individualizada para situações trabalhistas.</p><span className="oab-pending">OAB — informação pendente</span></div><div><h4>Navegação</h4><a href="#situacoes">Situações trabalhistas</a><a href="#saude-trabalho">Acidente e doença</a><a href="#como-funciona">Como funciona</a><a href="#faq">Perguntas frequentes</a></div><div><h4>Contato</h4><a href={whatsappUrl()}><MessageCircle />WhatsApp {site.contact.phoneLabel}</a><a href={`tel:+${site.contact.phone}`}><Phone />{site.contact.phoneLabel}</a><a href={`mailto:${site.contact.email}`}><Mail />{site.contact.email}</a><a href={site.contact.instagramUrl} target="_blank" rel="noreferrer"><Instagram />{site.contact.instagram}</a><a href={mapsUrl} target="_blank" rel="noreferrer"><MapPin />{site.office.address}<br />{site.office.district}</a></div></div><div className="container footer-bottom"><p>Este material tem caráter meramente informativo e não constitui publicidade profissional nos termos do Provimento nº 205/2021 do CFOAB. As informações aqui veiculadas não garantem resultados específicos. Cada caso depende de análise individual.</p><a href="https://somos4juris.com.br/" target="_blank" rel="noopener noreferrer">Desenvolvido por 4Juris</a></div></footer>;
+}
