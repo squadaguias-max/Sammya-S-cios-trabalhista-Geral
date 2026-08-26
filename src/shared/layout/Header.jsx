@@ -1,6 +1,6 @@
 import { Menu, MessageCircle, X } from "lucide-react";
 import { useState } from "react";
-import logo from "../../assets/logo 1.png";
+import logo from "../../assets/logo 1.webp";
 import { contactAnchor } from "../../config/template.config";
 
 export function Header() {

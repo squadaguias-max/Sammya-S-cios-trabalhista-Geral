@@ -1,5 +1,5 @@
 import { Instagram, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
-import logo from "../../assets/logo 1.png";
+import logo from "../../assets/logo 1.webp";
 import { templateConfig as site, whatsappUrl } from "../../config/template.config";
 
 export function Footer() {

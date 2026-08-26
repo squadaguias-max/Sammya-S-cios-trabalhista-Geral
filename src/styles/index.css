@@ -83,7 +83,7 @@ section[id] { scroll-margin-top: 86px; }
 .health-work { position: relative; overflow: hidden; padding: 105px 0; color: white; background: linear-gradient(120deg, #0c0d0c, #22211d); }
 .health-work::after { content: ''; position: absolute; right: -100px; top: -100px; width: 360px; height: 360px; border: 1px solid #bd925744; border-radius: 50%; }
 .health-grid { position: relative; z-index: 2; display: grid; grid-template-columns: .92fr 1.08fr; align-items: center; gap: 78px; }
-.health-photo { min-height: 560px; border-radius: 7px; background: linear-gradient(#0003, #0003), url('../assets/1782219978920.jpeg') center/cover; box-shadow: 28px 28px 0 #b98a4520; }
+.health-photo { min-height: 560px; border-radius: 7px; background: linear-gradient(#0003, #0003), url('../assets/1782219978920.webp') center/cover; box-shadow: 28px 28px 0 #b98a4520; }
 .health-work h2 { color: #fff; }
 .health-work p { color: #d0ccc4; font-size: .96rem; line-height: 1.78; }
 .health-work strong { color: #fff; }

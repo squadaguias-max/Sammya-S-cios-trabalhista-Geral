@@ -4,8 +4,8 @@ import {
   Mail, MessageCircle, Phone, Scale, ShieldCheck, Stethoscope,
 } from "lucide-react";
 import { createElement } from "react";
-import heroPhoto from "../../../assets/1782219943566.jpeg";
-import lawyerPhoto from "../../../assets/Foto 1.png";
+import heroPhoto from "../../../assets/1782219943566.webp";
+import lawyerPhoto from "../../../assets/Foto 1.webp";
 import { contactAnchor, templateConfig as site, whatsappUrl } from "../../../config/template.config";
 
 const situations = [
